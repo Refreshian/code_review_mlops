@@ -1,5 +1,4 @@
 import pandas as pd
-from datetime import datetime
 
 
 def add_time_features(df):
