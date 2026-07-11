@@ -8,3 +8,5 @@ def split_data(data):
     features = data.drop('fare_amount', axis=1)
     target = data['fare_amount']
     return train_test_split(features, target, test_size=0.2)
+
+print('1')
